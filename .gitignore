@@ -1,0 +1,31 @@
+# Data
+train2017/
+val2017/
+annotations/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Checkpoints
+*.pt
+*.pth
+checkpoints/
+
+# Env
+.env
+venv/
+.venv/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
